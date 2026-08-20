@@ -1,12 +1,12 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://john.dev/static/site-assets/images/share-ais-513315318.png" />
+<img width="1200" height="475" alt="GHBanner" src="https://Ai-studio.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
 
 
 This contains everything you need to run your app locally.
 
-View your app in AI : https://ai.john/apps/63d16370-a2a7-494a-8a17-dd60a815b593
+View your app in AI : https://ai.studio/apps/63d16370-a2a7-494a-8a17-dd60a815b593
 
 ## Run Locally
 
