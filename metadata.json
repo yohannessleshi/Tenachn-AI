@@ -1,0 +1,6 @@
+{
+  "name": "Tenachin AI - Health Guard",
+  "description": "Personalized preventative healthcare dashboard for managing chronic illnesses with hyper-local Ethiopian nutrition tracking and real-time emergency triage in Addis Ababa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
